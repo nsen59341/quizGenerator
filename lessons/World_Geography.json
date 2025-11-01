@@ -1,0 +1,45 @@
+{
+  "syllabus_outline": {
+    "title": "World Geography",
+    "learning_objectives": [
+      "Identify major continents, countries, and physical features",
+      "Understand the relationship between geography and human activity",
+      "Analyze global patterns and regional differences"
+    ],
+    "prerequisites": ["Basic map reading skills", "Interest in world cultures"]
+  },
+  "lessons": [
+    {
+      "subtopic_title": "Continents and Oceans",
+      "duration_minutes": 20,
+      "key_concepts": ["Continent", "Ocean", "Island"],
+      "vocabulary": ["Latitude", "Longitude", "Archipelago"],
+      "detailed_explanation": "Continents are large landmasses, oceans are vast bodies of water, and islands are smaller landforms surrounded by water.",
+      "examples": ["Africa as a continent", "Pacific Ocean as the largest ocean"],
+      "summary": "Students learn to identify and locate continents and oceans on a map.",
+      "target_audience": "Grade 6-8",
+      "learning_objectives": ["Locate continents and oceans", "Describe their features"],
+      "required_materials": ["World map", "Atlas"],
+      "resources": [
+        {"type": "visual", "description": "World map highlighting continents and oceans", "accessibility": "Alt text: World map with continents and oceans labeled"},
+        {"type": "reference", "citation": "National Geographic Society. (2020). World Atlas. National Geographic.", "url": "https://www.nationalgeographic.org/education/resource-library?keyword=geography"}
+      ]
+    },
+    {
+      "subtopic_title": "Major Countries and Physical Features",
+      "duration_minutes": 25,
+      "key_concepts": ["Country", "Mountain", "River", "Desert"],
+      "vocabulary": ["Region", "Population", "Climate"],
+      "detailed_explanation": "Countries are political regions, while mountains, rivers, and deserts are important physical features that shape human activity.",
+      "examples": ["Mount Everest as the highest mountain", "Nile River as the longest river"],
+      "summary": "Students explore major countries and physical features, and discuss their impact on societies.",
+      "target_audience": "Grade 6-8",
+      "learning_objectives": ["Identify major countries and features", "Discuss their significance"],
+      "required_materials": ["Interactive globe", "Physical map"],
+      "resources": [
+        {"type": "visual", "description": "Map showing major countries and physical features", "accessibility": "Alt text: Map with countries, mountains, rivers, and deserts labeled"},
+        {"type": "reference", "citation": "National Geographic Society. (2020). World Atlas. National Geographic.", "url": "https://www.nationalgeographic.org/education/resource-library?keyword=geography"}
+      ]
+    }
+  ]
+}

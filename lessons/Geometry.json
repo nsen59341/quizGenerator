@@ -1,0 +1,45 @@
+{
+  "syllabus_outline": {
+    "title": "Geometry",
+    "learning_objectives": [
+      "Understand basic geometric shapes and properties",
+      "Apply geometric principles to solve problems",
+      "Explore the role of geometry in real-world contexts"
+    ],
+    "prerequisites": ["Basic arithmetic", "Familiarity with measurement concepts"]
+  },
+  "lessons": [
+    {
+      "subtopic_title": "Points, Lines, and Angles",
+      "duration_minutes": 20,
+      "key_concepts": ["Point", "Line", "Angle"],
+      "vocabulary": ["Vertex", "Ray", "Degree"],
+      "detailed_explanation": "Points are locations in space, lines connect points, and angles are formed by two lines meeting at a vertex.",
+      "examples": ["Drawing points and lines on graph paper", "Measuring angles with a protractor"],
+      "summary": "Students learn the foundational elements of geometry and how to identify and measure them.",
+      "target_audience": "Grade 6-8",
+      "learning_objectives": ["Identify points, lines, and angles", "Measure angles accurately"],
+      "required_materials": ["Ruler", "Protractor", "Graph paper"],
+      "resources": [
+        {"type": "visual", "description": "Diagram of points, lines, and angles", "accessibility": "Alt text: Diagram showing labeled points, lines, and angles"},
+        {"type": "reference", "citation": "Lang, S. (1988). Geometry. Springer-Verlag.", "url": "https://www.khanacademy.org/math/geometry"}
+      ]
+    },
+    {
+      "subtopic_title": "Polygons and Circles",
+      "duration_minutes": 25,
+      "key_concepts": ["Polygon", "Circle", "Perimeter", "Area"],
+      "vocabulary": ["Radius", "Diameter", "Vertex", "Edge"],
+      "detailed_explanation": "Polygons are shapes with straight sides, circles are round shapes defined by radius and diameter. Perimeter and area are key properties.",
+      "examples": ["Calculating area of a triangle", "Drawing circles with a compass"],
+      "summary": "Students explore properties and formulas for polygons and circles.",
+      "target_audience": "Grade 6-8",
+      "learning_objectives": ["Classify polygons", "Calculate perimeter and area"],
+      "required_materials": ["Compass", "Ruler", "Formula charts"],
+      "resources": [
+        {"type": "visual", "description": "Polygon and circle diagrams", "accessibility": "Alt text: Diagrams of polygons and circles with labeled parts"},
+        {"type": "reference", "citation": "Lang, S. (1988). Geometry. Springer-Verlag.", "url": "https://www.khanacademy.org/math/geometry"}
+      ]
+    }
+  ]
+}

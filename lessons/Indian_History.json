@@ -1,0 +1,48 @@
+{
+  "syllabus_outline": {
+    "title": "Indian History",
+    "learning_objectives": [
+      "Understand major periods in Indian history",
+      "Identify key figures and events",
+      "Analyze the impact of historical developments on modern India"
+    ],
+    "prerequisites": [
+      "Basic understanding of world history",
+      "Interest in social studies"
+    ]
+  },
+  "lessons": [
+    {
+      "subtopic_title": "Indus Valley Civilization",
+      "duration_minutes": 30,
+      "key_concepts": ["Urban planning", "Trade", "Script"],
+      "vocabulary": ["Harappa", "Mohenjo-daro", "Granary"],
+      "detailed_explanation": "The Indus Valley Civilization was one of the world's earliest urban societies, known for its advanced city planning, trade networks, and undeciphered script.",
+      "examples": ["Grid layout of Harappa", "Artifacts from Mohenjo-daro"],
+      "summary": "Students learn about the origins, achievements, and decline of the Indus Valley Civilization.",
+      "target_audience": "Grade 8-10",
+      "learning_objectives": ["Describe features of Indus Valley cities", "Explain the significance of trade and writing"],
+      "required_materials": ["Maps", "Images of artifacts"],
+      "resources": [
+        {"type": "visual", "description": "Map of Indus Valley sites", "accessibility": "Alt text: Map showing Harappa and Mohenjo-daro"},
+        {"type": "reference", "citation": "Possehl, G.L. (2002). The Indus Civilization. Oxford University Press.", "url": "https://www.harappa.com/har/indus-sarasvati.html"}
+      ]
+    },
+    {
+      "subtopic_title": "Maurya Empire",
+      "duration_minutes": 25,
+      "key_concepts": ["Centralized government", "Ashoka", "Edicts"],
+      "vocabulary": ["Chandragupta", "Kautilya", "Dhamma"],
+      "detailed_explanation": "The Maurya Empire unified much of India under a single administration, with Emperor Ashoka promoting nonviolence and welfare through his edicts.",
+      "examples": ["Ashoka's pillars", "Spread of Buddhism"],
+      "summary": "Students explore the rise, governance, and legacy of the Maurya Empire.",
+      "target_audience": "Grade 8-10",
+      "learning_objectives": ["Explain the role of Ashoka in Indian history", "Identify features of Mauryan administration"],
+      "required_materials": ["Timeline charts", "Images of edicts"],
+      "resources": [
+        {"type": "visual", "description": "Ashoka pillar image", "accessibility": "Alt text: Photo of Ashoka pillar"},
+        {"type": "reference", "citation": "Thapar, R. (2015). A History of India. Penguin Books.", "url": "https://www.britannica.com/topic/Mauryan-dynasty"}
+      ]
+    }
+  ]
+}

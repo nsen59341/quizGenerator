@@ -1,0 +1,45 @@
+{
+  "syllabus_outline": {
+    "title": "Basic Chemistry",
+    "learning_objectives": [
+      "Understand the structure of matter",
+      "Identify elements, compounds, and mixtures",
+      "Explore chemical reactions and their applications"
+    ],
+    "prerequisites": ["Basic science knowledge", "Familiarity with laboratory safety"]
+  },
+  "lessons": [
+    {
+      "subtopic_title": "Atoms and Molecules",
+      "duration_minutes": 20,
+      "key_concepts": ["Atom", "Molecule", "Element"],
+      "vocabulary": ["Proton", "Neutron", "Electron"],
+      "detailed_explanation": "Atoms are the basic units of matter, made of protons, neutrons, and electrons. Molecules are combinations of atoms.",
+      "examples": ["Water molecule (H2O)", "Oxygen atom (O)"],
+      "summary": "Students learn about atomic structure and how molecules are formed.",
+      "target_audience": "Grade 7-9",
+      "learning_objectives": ["Describe atomic structure", "Explain molecule formation"],
+      "required_materials": ["Periodic table", "Molecular models"],
+      "resources": [
+        {"type": "visual", "description": "Diagram of an atom and molecule", "accessibility": "Alt text: Diagram showing atom structure and water molecule"},
+        {"type": "reference", "citation": "Brown, T.L., LeMay, H.E., Bursten, B.E. (2012). Chemistry: The Central Science. Pearson.", "url": "https://www.khanacademy.org/science/chemistry"}
+      ]
+    },
+    {
+      "subtopic_title": "Elements, Compounds, and Mixtures",
+      "duration_minutes": 20,
+      "key_concepts": ["Element", "Compound", "Mixture"],
+      "vocabulary": ["Bond", "Solution", "Homogeneous", "Heterogeneous"],
+      "detailed_explanation": "Elements are pure substances, compounds are made of two or more elements, and mixtures are physical combinations of substances.",
+      "examples": ["Table salt (NaCl) as a compound", "Air as a mixture"],
+      "summary": "Students differentiate between elements, compounds, and mixtures with examples.",
+      "target_audience": "Grade 7-9",
+      "learning_objectives": ["Identify elements, compounds, and mixtures", "Give examples of each"],
+      "required_materials": ["Sample substances", "Lab equipment"],
+      "resources": [
+        {"type": "visual", "description": "Chart of elements, compounds, and mixtures", "accessibility": "Alt text: Chart showing examples of elements, compounds, and mixtures"},
+        {"type": "reference", "citation": "Brown, T.L., LeMay, H.E., Bursten, B.E. (2012). Chemistry: The Central Science. Pearson.", "url": "https://www.khanacademy.org/science/chemistry"}
+      ]
+    }
+  ]
+}
